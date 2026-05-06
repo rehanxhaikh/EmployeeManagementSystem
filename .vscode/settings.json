@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "lib",
+        "src"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\DELL\\Desktop\\EmployeeManagementSystem\\lib\\mysql-connector-j-9.7.0.jar"
+    ]
+}
